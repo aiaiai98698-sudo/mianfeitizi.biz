@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "note": "客户端免费不代表网络服务免费。部分 iOS 客户端在 App Store 为付费应用，实际售价与上架情况以所属地区商店为准。",
+  "platforms": [
+    {
+      "platform": "Windows",
+      "clients": [
+        { "name": "Clash Verge Rev", "core": "Mihomo", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "v2rayN", "core": "Xray / sing-box 等多核心", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["节点链接", "通用订阅"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "FlClash", "core": "Mihomo", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Hiddify", "core": "sing-box 等多协议", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅", "远程配置"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Karing", "core": "sing-box", "pricing": "免费（以官方发布为准）", "sourceType": "GitHub", "subscriptionFormats": ["多订阅格式"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Clash Mi", "core": "Mihomo", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    },
+    {
+      "platform": "Android",
+      "clients": [
+        { "name": "v2rayNG", "core": "Xray", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["节点链接", "订阅导入"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "FlClash", "core": "Mihomo", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "NekoBox for Android", "core": "sing-box", "pricing": "免费开源（勿下 Google Play 第三方控制版）", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅"], "status": "Limited", "verifiedAt": "2026-12-02" },
+        { "name": "Hiddify", "core": "多协议", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["多种订阅格式"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Karing", "core": "sing-box", "pricing": "免费（以官方发布为准）", "sourceType": "GitHub", "subscriptionFormats": ["多订阅格式"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "sing-box for Android (SFA)", "core": "sing-box", "pricing": "免费开源", "sourceType": "官方文档", "subscriptionFormats": ["原生 sing-box 配置"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    },
+    {
+      "platform": "iOS",
+      "clients": [
+        { "name": "Shadowrocket（小火箭）", "core": "自研多协议内核", "pricing": "付费（美区 App Store 付费应用）", "sourceType": "App Store", "subscriptionFormats": ["通用订阅", "节点链接"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Stash", "core": "Clash 兼容内核", "pricing": "付费（美区 App Store 付费应用）", "sourceType": "App Store", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Quantumult X（圈 X）", "core": "自研规则引擎", "pricing": "付费（美区 App Store 付费应用）", "sourceType": "App Store", "subscriptionFormats": ["Quantumult X 配置"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Surge 5", "core": "Surge 内核", "pricing": "含应用内购买", "sourceType": "App Store", "subscriptionFormats": ["Surge 配置"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "sing-box (SFI)", "core": "sing-box", "pricing": "免费开源", "sourceType": "官方文档 / App Store", "subscriptionFormats": ["原生 sing-box 配置"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Karing", "core": "sing-box", "pricing": "免费（以 App Store 地区为准）", "sourceType": "App Store", "subscriptionFormats": ["多种订阅格式"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    },
+    {
+      "platform": "macOS",
+      "clients": [
+        { "name": "Clash Verge Rev", "core": "Mihomo", "pricing": "免费开源（区分 Intel / Apple Silicon）", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "FlClash", "core": "Mihomo", "pricing": "免费开源（区分架构）", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Hiddify", "core": "多协议", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Karing", "core": "sing-box", "pricing": "免费（以官方发布为准）", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Surge Mac", "core": "Surge 内核", "pricing": "商业付费", "sourceType": "官网", "subscriptionFormats": ["Surge 配置"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    },
+    {
+      "platform": "Linux",
+      "clients": [
+        { "name": "Clash Verge Rev", "core": "Mihomo", "pricing": "免费开源（DEB / RPM / AppImage）", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "FlClash", "core": "Mihomo", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "v2rayA", "core": "Xray / v2ray", "pricing": "免费开源（Web 控制界面）", "sourceType": "GitHub", "subscriptionFormats": ["节点与订阅"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Hiddify", "core": "多协议", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    },
+    {
+      "platform": "OpenWrt",
+      "clients": [
+        { "name": "OpenClash", "core": "Mihomo / Clash", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "PassWall2", "core": "Xray / sing-box", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["多格式订阅"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "Nikki", "core": "Mihomo", "pricing": "免费开源（要求 OpenWrt 24.10+）", "sourceType": "GitHub", "subscriptionFormats": ["Clash YAML"], "status": "Available", "verifiedAt": "2026-12-02" },
+        { "name": "HomeProxy", "core": "sing-box", "pricing": "免费开源", "sourceType": "GitHub", "subscriptionFormats": ["sing-box 配置"], "status": "Available", "verifiedAt": "2026-12-02" }
+      ]
+    }
+  ]
+}

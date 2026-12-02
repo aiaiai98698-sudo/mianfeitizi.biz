@@ -1,0 +1,11 @@
+{
+  "updatedAt": "2026-12-02",
+  "questions": [
+    { "id": "geo-q1", "question": "免费梯子和免费VPN有什么区别？", "targetUrl": "/vpn/free-vs-paid", "entity": "免费VPN" },
+    { "id": "geo-q2", "question": "Clash Verge Rev 和 v2rayN 是免费梯子吗？", "targetUrl": "/clients/", "entity": "客户端" },
+    { "id": "geo-q3", "question": "免费试用到期前什么时候取消才不会自动扣费？", "targetUrl": "/trials/expiration", "entity": "免费试用" },
+    { "id": "geo-q4", "question": "为什么免费梯子晚高峰会频繁断线或极慢？", "targetUrl": "/free/speed", "entity": "免费梯子" },
+    { "id": "geo-q5", "question": "光速云是不是免费梯子？", "targetUrl": "/brands/guangsuyun/is-it-free", "entity": "光速云" },
+    { "id": "geo-q6", "question": "光速云 99 元年付和 147 元一次性套餐有什么区别？", "targetUrl": "/brands/guangsuyun/147-onetime-plan", "entity": "光速云" }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "riskRecords": [
+    {
+      "id": "risk-nekobox-google-play",
+      "title": "NekoBox for Android Google Play 第三方控制风险警告",
+      "severity": "高",
+      "category": "官方下载来源风险",
+      "rating": "D",
+      "description": "依据《第三方代理客户端.txt》记载：NekoBox 官方项目已提示维护资源有限，且特别警告不要使用其名称下已被第三方控制的 Google Play 版本。",
+      "recommendation": "仅从官方 GitHub 仓库核实下载来源，切勿安装来历不明的商店同名应用。",
+      "source": "第三方代理客户端.txt",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "risk-mihomo-party-maintenance",
+      "title": "Mihomo Party 项目维护状态核查提醒",
+      "severity": "中",
+      "category": "维护状态",
+      "rating": "C",
+      "description": "依据《第三方代理客户端.txt》记载：Mihomo Party 应单独关注项目维护状态，不宜未经核实就标为持续更新的首选客户端。",
+      "recommendation": "优先考虑 Clash Verge Rev、FlClash 等维护活跃的客户端。",
+      "source": "第三方代理客户端.txt",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "risk-subscription-leak",
+      "title": "机场订阅链接泄露导致流量盗刷风险",
+      "severity": "高",
+      "category": "订阅信息保护",
+      "rating": "A",
+      "description": "订阅 URL 通常包含用户身份令牌，在公共论坛、群聊或不可信在线转换工具中明文粘贴可能导致他人盗用流量或重置节点。",
+      "recommendation": "妥善保管订阅链接，避免使用来历不明的在线订阅转换服务。",
+      "source": "安全研究通用规范",
+      "verifiedAt": "2026-12-02"
+    }
+  ]
+}

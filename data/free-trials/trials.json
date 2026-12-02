@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "note": "所有免费试用条目均须明确开始条件、试用期限、试用额度、付款方式、自动续费、取消方式及到期规则；未核实具体数值禁止编造。",
+  "trials": [
+    {
+      "id": "trial-model-card-required",
+      "name": "绑卡自动续费型免费试用（通用审查模型）",
+      "startCondition": "注册账号并绑定信用卡 / Apple ID / Google Play 支付方式",
+      "trialDays": "待核实（常见为 3–7 天，依具体服务商官网为准）",
+      "trialQuota": "待核实（部分服务限制试用期总流量）",
+      "paymentMethodRequired": true,
+      "autoRenewal": true,
+      "cancellationMethod": "须在试用期结束至少 24 小时前于官网账单中心或应用商店订阅管理中关闭自动续费（仅卸载客户端无效）",
+      "postExpirationRule": "未提前取消将按默认周期（常见为年付或高价月付）自动扣费",
+      "verificationStatus": "Unverified"
+    },
+    {
+      "id": "trial-model-no-card",
+      "name": "免绑卡定量体验型（通用审查模型）",
+      "startCondition": "仅需邮箱或设备验证，无需绑定支付方式",
+      "trialDays": "待核实（通常按小时、天数或一次性流量计算）",
+      "trialQuota": "待核实（用完即止，不自动扣费）",
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "cancellationMethod": "到期自动停止或降级，无需手动取消扣费",
+      "postExpirationRule": "停止提供高速节点或完全断连，需自行决定是否购买付费套餐",
+      "verificationStatus": "Unverified"
+    }
+  ]
+}

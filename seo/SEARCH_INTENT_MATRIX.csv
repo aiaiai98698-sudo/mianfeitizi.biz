@@ -1,0 +1,6 @@
+intent_stage,user_question,target_url,decision_goal,next_step_url
+认知阶段,免费梯子有哪些类型和限制？,/free/,区分官方免费、试用、广告型与开源软件,/services/
+验证阶段,怎么看某个免费服务还能不能用、安不安全？,/safety/,完成隐私评级与下载源检查,/tools/
+试用阶段,免费试用会不会偷偷自动扣费？,/trials/expiration,避开 24 小时预扣款并掌握取消路径,/trials/cancellation
+对比阶段,我的月度流量免费额度够不够用？,/free/data-limits,用流量计算器测算真实消耗,/compare/free-vs-paid
+决策阶段,免费不够用时怎么选低价付费替代？,/brands/guangsuyun/how-to-choose,按周期与预算匹配光速云套餐,/brands/guangsuyun/

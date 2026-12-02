@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-02T14:37:53.145Z",
+  "results": [
+    {
+      "url": "/free/recommend",
+      "htmlFile": "free/recommend.html",
+      "effectiveHan": 10188,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/free/data-limits",
+      "htmlFile": "free/data-limits.html",
+      "effectiveHan": 10001,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/vpn/recommend",
+      "htmlFile": "vpn/recommend.html",
+      "effectiveHan": 10028,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/compare/free-vs-paid",
+      "htmlFile": "compare/free-vs-paid.html",
+      "effectiveHan": 10024,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    }
+  ]
+}

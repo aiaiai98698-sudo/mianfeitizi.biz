@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "note": "开源软件仅代表本地代理客户端免费，不提供网络节点或免费流量；未获一手官网核实的网络服务参数统一标注待核实及 Unverified/Not Tested。",
+  "items": [
+    {
+      "id": "fs-oss-clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "slug": "clash-verge-rev",
+      "provider": "Clash Verge Rev 开源社区",
+      "serviceType": "local-proxy-client",
+      "freeType": "开源软件",
+      "quota": 0,
+      "quotaUnit": "GB",
+      "quotaPeriod": "不含网络流量（仅本地客户端）",
+      "trialDays": 0,
+      "speedLimit": "无软件内置限速（取决于所接入服务）",
+      "deviceLimit": "本地多端安装无账号限制",
+      "regionLimit": "取决于所导入订阅节点",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（开源项目遵循 GitHub 仓库说明）",
+      "officialSource": "GitHub 官方开源仓库（来源：第三方代理客户端.txt）",
+      "sourceType": "community-verified-doc",
+      "verificationStatus": "Available",
+      "verifiedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Available",
+          "note": "依据第三方代理客户端资料入库，明确标注为开源软件而非免费网络服务。"
+        }
+      ]
+    },
+    {
+      "id": "fs-oss-v2rayn",
+      "name": "v2rayN",
+      "slug": "v2rayn",
+      "provider": "2dust 开源项目",
+      "serviceType": "local-proxy-client",
+      "freeType": "开源软件",
+      "quota": 0,
+      "quotaUnit": "GB",
+      "quotaPeriod": "不含网络流量（仅本地客户端）",
+      "trialDays": 0,
+      "speedLimit": "无软件内置限速（取决于所接入服务）",
+      "deviceLimit": "本地安装无账号限制",
+      "regionLimit": "取决于所导入节点配置",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（开源项目遵循 GitHub 仓库说明）",
+      "officialSource": "GitHub 官方开源仓库（来源：第三方代理客户端.txt）",
+      "sourceType": "community-verified-doc",
+      "verificationStatus": "Available",
+      "verifiedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Available",
+          "note": "依据第三方代理客户端资料入库，支持 Xray、sing-box 等核心。"
+        }
+      ]
+    },
+    {
+      "id": "fs-oss-v2rayng",
+      "name": "v2rayNG",
+      "slug": "v2rayng",
+      "provider": "2dust 开源项目",
+      "serviceType": "local-proxy-client",
+      "freeType": "开源软件",
+      "quota": 0,
+      "quotaUnit": "GB",
+      "quotaPeriod": "不含网络流量（仅本地客户端）",
+      "trialDays": 0,
+      "speedLimit": "无软件内置限速（取决于所接入服务）",
+      "deviceLimit": "Android 设备本地安装无限制",
+      "regionLimit": "取决于所导入节点配置",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（开源项目遵循 GitHub 仓库说明）",
+      "officialSource": "GitHub 官方开源仓库（来源：第三方代理客户端.txt）",
+      "sourceType": "community-verified-doc",
+      "verificationStatus": "Available",
+      "verifiedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Available",
+          "note": "依据第三方代理客户端资料入库，Android 主流 Xray 系客户端。"
+        }
+      ]
+    },
+    {
+      "id": "fs-oss-flclash",
+      "name": "FlClash",
+      "slug": "flclash",
+      "provider": "FlClash 开源项目",
+      "serviceType": "local-proxy-client",
+      "freeType": "开源软件",
+      "quota": 0,
+      "quotaUnit": "GB",
+      "quotaPeriod": "不含网络流量（仅本地客户端）",
+      "trialDays": 0,
+      "speedLimit": "无软件内置限速（取决于所接入服务）",
+      "deviceLimit": "跨平台本地安装无限制",
+      "regionLimit": "取决于所导入订阅配置",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（开源项目遵循 GitHub 仓库说明）",
+      "officialSource": "GitHub 官方开源仓库（来源：第三方代理客户端.txt）",
+      "sourceType": "community-verified-doc",
+      "verificationStatus": "Available",
+      "verifiedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Available",
+          "note": "依据第三方代理客户端资料入库，基于 Mihomo 内核。"
+        }
+      ]
+    },
+    {
+      "id": "fs-oss-hiddify",
+      "name": "Hiddify",
+      "slug": "hiddify",
+      "provider": "Hiddify 开源项目",
+      "serviceType": "local-proxy-client",
+      "freeType": "开源软件",
+      "quota": 0,
+      "quotaUnit": "GB",
+      "quotaPeriod": "不含网络流量（仅本地客户端）",
+      "trialDays": 0,
+      "speedLimit": "无软件内置限速（取决于所接入服务）",
+      "deviceLimit": "跨平台本地安装无限制",
+      "regionLimit": "取决于所导入订阅配置",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（开源项目遵循 GitHub 仓库说明）",
+      "officialSource": "GitHub 官方开源仓库（来源：第三方代理客户端.txt）",
+      "sourceType": "community-verified-doc",
+      "verificationStatus": "Available",
+      "verifiedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Available",
+          "note": "依据第三方代理客户端资料入库，支持多协议与自动节点选择。"
+        }
+      ]
+    },
+    {
+      "id": "fs-net-official-free-tier-pending",
+      "name": "官方永久免费层级（待核实队列）",
+      "slug": "official-free-tier-pending",
+      "provider": "待核实官方服务商",
+      "serviceType": "vpn-network-service",
+      "freeType": "永久免费",
+      "quota": null,
+      "quotaUnit": "GB",
+      "quotaPeriod": "待核实",
+      "trialDays": 0,
+      "speedLimit": "待核实（通常存在高峰期限速）",
+      "deviceLimit": "待核实（通常 1 台设备）",
+      "regionLimit": "待核实（通常限少数免费地区）",
+      "registrationRequired": true,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实",
+      "officialSource": "待核实官网一手页面",
+      "sourceType": "pending-verification",
+      "verificationStatus": "Unverified",
+      "verifiedAt": null,
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Unverified",
+          "note": "建立永久免费层级标准档案结构，待逐一核实官网一手数据后填充具体品牌。"
+        }
+      ]
+    },
+    {
+      "id": "fs-net-monthly-quota-pending",
+      "name": "月度免费流量额度型（待核实队列）",
+      "slug": "monthly-free-quota-pending",
+      "provider": "待核实官方服务商",
+      "serviceType": "vpn-network-service",
+      "freeType": "免费流量额度",
+      "quota": null,
+      "quotaUnit": "GB",
+      "quotaPeriod": "每月重置（具体数值待核实）",
+      "trialDays": 0,
+      "speedLimit": "待核实",
+      "deviceLimit": "待核实",
+      "regionLimit": "待核实",
+      "registrationRequired": true,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实",
+      "officialSource": "待核实官网一手页面",
+      "sourceType": "pending-verification",
+      "verificationStatus": "Not Tested",
+      "verifiedAt": null,
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Not Tested",
+          "note": "建立月度免费流量额度档案结构，禁止在未核实前填入估算 GB 数值。"
+        }
+      ]
+    },
+    {
+      "id": "fs-net-new-user-quota-pending",
+      "name": "新用户一次性免费额度（待核实队列）",
+      "slug": "new-user-free-quota-pending",
+      "provider": "待核实官方服务商",
+      "serviceType": "proxy-network-service",
+      "freeType": "新用户免费额度",
+      "quota": null,
+      "quotaUnit": "GB",
+      "quotaPeriod": "一次性（用完即止）",
+      "trialDays": null,
+      "speedLimit": "待核实",
+      "deviceLimit": "待核实",
+      "regionLimit": "待核实",
+      "registrationRequired": true,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实",
+      "officialSource": "待核实官网一手页面",
+      "sourceType": "pending-verification",
+      "verificationStatus": "Unverified",
+      "verifiedAt": null,
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Unverified",
+          "note": "新用户一次性体验额度档案占位，待核实注册门槛与有效期。"
+        }
+      ]
+    },
+    {
+      "id": "fs-net-trial-pending",
+      "name": "限时免费试用型（待核实队列）",
+      "slug": "limited-time-trial-pending",
+      "provider": "待核实官方服务商",
+      "serviceType": "vpn-network-service",
+      "freeType": "限时试用",
+      "quota": null,
+      "quotaUnit": "GB",
+      "quotaPeriod": "试用期（天数待核实）",
+      "trialDays": null,
+      "speedLimit": "待核实",
+      "deviceLimit": "待核实",
+      "regionLimit": "待核实",
+      "registrationRequired": true,
+      "paymentMethodRequired": true,
+      "autoRenewal": true,
+      "privacyPolicyUrl": "待核实",
+      "officialSource": "待核实官网与商店订阅条款",
+      "sourceType": "pending-verification",
+      "verificationStatus": "Trial",
+      "verifiedAt": null,
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Trial",
+          "note": "标注需重点核查绑卡条件与自动续费开关。"
+        }
+      ]
+    },
+    {
+      "id": "fs-net-ad-supported-pending",
+      "name": "广告支持型免费服务（待核实队列）",
+      "slug": "ad-supported-free-pending",
+      "provider": "待核实第三方应用",
+      "serviceType": "vpn-network-service",
+      "freeType": "广告支持型免费服务",
+      "quota": null,
+      "quotaUnit": "GB",
+      "quotaPeriod": "分段/广告解锁（待核实）",
+      "trialDays": 0,
+      "speedLimit": "待核实",
+      "deviceLimit": "待核实",
+      "regionLimit": "待核实",
+      "registrationRequired": false,
+      "paymentMethodRequired": false,
+      "autoRenewal": false,
+      "privacyPolicyUrl": "待核实（需重点审查广告 SDK 数据收集）",
+      "officialSource": "待核实应用商店官方页面",
+      "sourceType": "pending-verification",
+      "verificationStatus": "Limited",
+      "verifiedAt": null,
+      "updatedAt": "2026-12-02",
+      "historicalChanges": [
+        {
+          "date": "2026-12-02",
+          "status": "Limited",
+          "note": "此类服务普遍存在隐私条款风险，已同步关联 privacy/risk-records.json。"
+        }
+      ]
+    }
+  ]
+}

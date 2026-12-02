@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-02T15:07:02.397Z",
+  "results": [
+    {
+      "url": "/brands/guangsuyun/is-it-free",
+      "htmlFile": "brands/guangsuyun/is-it-free.html",
+      "effectiveHan": 10027,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/brands/guangsuyun/vs-free-tizi",
+      "htmlFile": "brands/guangsuyun/vs-free-tizi.html",
+      "effectiveHan": 10947,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/brands/guangsuyun/99-yearly-plan",
+      "htmlFile": "brands/guangsuyun/99-yearly-plan.html",
+      "effectiveHan": 10032,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/brands/guangsuyun/147-onetime-plan",
+      "htmlFile": "brands/guangsuyun/147-onetime-plan.html",
+      "effectiveHan": 10035,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/brands/guangsuyun/25-monthly-plan",
+      "htmlFile": "brands/guangsuyun/25-monthly-plan.html",
+      "effectiveHan": 10084,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/brands/guangsuyun/how-to-choose",
+      "htmlFile": "brands/guangsuyun/how-to-choose.html",
+      "effectiveHan": 10003,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    },
+    {
+      "url": "/trials/cancellation",
+      "htmlFile": "trials/cancellation.html",
+      "effectiveHan": 10054,
+      "targetMinHan": 10000,
+      "remainingHan": 0,
+      "passed": true
+    }
+  ]
+}

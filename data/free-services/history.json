@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "events": [
+    {
+      "eventId": "hist-20261202-01",
+      "serviceId": "fs-oss-clash-verge-rev",
+      "previousStatus": null,
+      "newStatus": "Available",
+      "changedAt": "2026-12-02",
+      "reason": "初始化建库，依据第三方代理客户端资料确认为开源客户端（不含网络节点）。"
+    },
+    {
+      "eventId": "hist-20261202-02",
+      "serviceId": "fs-net-official-free-tier-pending",
+      "previousStatus": null,
+      "newStatus": "Unverified",
+      "changedAt": "2026-12-02",
+      "reason": "初始化待核实队列，等待官网一手核实。"
+    },
+    {
+      "eventId": "hist-20261202-03",
+      "serviceId": "fs-net-monthly-quota-pending",
+      "previousStatus": null,
+      "newStatus": "Not Tested",
+      "changedAt": "2026-12-02",
+      "reason": "初始化待实测队列。"
+    }
+  ]
+}

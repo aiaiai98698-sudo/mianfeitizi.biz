@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "relations": [
+    { "from": "ent-free-tizi", "relation": "includes_category", "to": "ent-free-vpn" },
+    { "from": "ent-free-tizi", "relation": "tracked_in", "to": "ent-free-service" },
+    { "from": "ent-free-service", "relation": "bounded_by", "to": "ent-free-quota" },
+    { "from": "ent-free-service", "relation": "offers_mode", "to": "ent-free-trial" },
+    { "from": "ent-client", "relation": "distinct_from", "to": "ent-free-service", "note": "开源客户端免费不等于网络服务免费" },
+    { "from": "ent-free-service", "relation": "evaluated_by", "to": "ent-privacy-policy" },
+    { "from": "ent-free-tizi", "relation": "upgrades_to", "to": "ent-paid-alt" },
+    { "from": "ent-paid-alt", "relation": "primary_recommendation", "to": "ent-guangsuyun" }
+  ]
+}

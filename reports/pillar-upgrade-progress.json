@@ -1,0 +1,97 @@
+{
+  "updatedAt": "2026-12-02",
+  "thresholdHan": 10000,
+  "recommendedHan": 15000,
+  "pillars": [
+    {
+      "url": "/free/",
+      "file": "docs/free/index.md",
+      "priority": "S",
+      "requiresTenThousand": true,
+      "targetHan": 12500,
+      "actualHan": 12627,
+      "status": "已验收",
+      "nextAction": "已完成12章万字级正文、构建零死链及12,627有效汉字验收"
+    },
+    {
+      "url": "/vpn/",
+      "file": "docs/vpn/index.md",
+      "priority": "S",
+      "requiresTenThousand": true,
+      "targetHan": 12500,
+      "actualHan": 10115,
+      "status": "已验收",
+      "nextAction": "已完成12章万字级正文、构建零死链及10,115有效汉字验收"
+    },
+    {
+      "url": "/services/",
+      "file": "docs/services/index.md",
+      "priority": "S",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10037,
+      "status": "已验收",
+      "nextAction": "已完成16章万字级正文、工具直连、构建零死链及10,037有效汉字验收"
+    },
+    {
+      "url": "/trials/",
+      "file": "docs/trials/index.md",
+      "priority": "A",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10028,
+      "status": "已验收",
+      "nextAction": "已完成15章万字级正文、TrialTimelineTool集成、构建零死链及10,028有效汉字验收"
+    },
+    {
+      "url": "/safety/",
+      "file": "docs/safety/index.md",
+      "priority": "A",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10000,
+      "status": "已验收",
+      "nextAction": "已完成14章万字级正文、RiskChecklistTool与risk-records直连、构建零死链及10,000有效汉字验收"
+    },
+    {
+      "url": "/compare/",
+      "file": "docs/compare/index.md",
+      "priority": "A",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10010,
+      "status": "已验收",
+      "nextAction": "已完成14章万字级正文、CostCalculatorTool与FreeVsPaidTool集成、构建零死链及10,010有效汉字验收"
+    },
+    {
+      "url": "/alternatives/",
+      "file": "docs/alternatives/index.md",
+      "priority": "A",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10002,
+      "status": "已验收",
+      "nextAction": "已完成16章万字级正文、光速云7档套餐与推广披露、构建零死链及10,002有效汉字验收"
+    },
+    {
+      "url": "/clients/",
+      "file": "docs/clients/index.md",
+      "priority": "B",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10000,
+      "status": "已验收",
+      "nextAction": "已完成16章万字级正文、ClientCompatTool集成、构建零死链及10,000有效汉字验收"
+    },
+    {
+      "url": "/devices/",
+      "file": "docs/devices/index.md",
+      "priority": "B",
+      "requiresTenThousand": true,
+      "targetHan": 12000,
+      "actualHan": 10003,
+      "status": "已验收",
+      "nextAction": "已完成全站全部9大一级专题万字级正文建设与验收"
+    }
+  ]
+}

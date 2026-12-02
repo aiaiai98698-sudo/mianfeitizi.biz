@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "expirationRules": [
+    {
+      "ruleId": "exp-auto-renew-24h",
+      "title": "应用商店订阅 24 小时提前扣费窗口",
+      "platform": "iOS App Store / Google Play",
+      "riskLevel": "高",
+      "description": "多数应用内购免费试用会在到期前 24 小时内触发续费预扣款，建议至少提前 24–48 小时手动取消。"
+    },
+    {
+      "ruleId": "exp-quota-before-days",
+      "title": "流量先耗尽导致试用提前结束",
+      "platform": "多平台通用",
+      "riskLevel": "中",
+      "description": "部分服务同时限制“天数”与“流量”，先达到任一上限即结束试用。"
+    },
+    {
+      "ruleId": "exp-uninstall-not-cancel",
+      "title": "卸载 App 不等于取消订阅",
+      "platform": "Android / iOS / 桌面端",
+      "riskLevel": "高",
+      "description": "删除客户端软件不会终止服务端或应用商店的自动扣费协议，必须前往对应账单后台取消。"
+    }
+  ]
+}

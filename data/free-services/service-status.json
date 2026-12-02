@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "allowedStatuses": [
+    "Available",
+    "Trial",
+    "Limited",
+    "Expired",
+    "Unverified",
+    "Not Tested"
+  ],
+  "ruleNote": "不得因为单次无法访问就直接认定服务停止运营；状态变更须记录至 history.json。",
+  "statuses": [
+    { "serviceId": "fs-oss-clash-verge-rev", "status": "Available", "checkedAt": "2026-12-02", "note": "开源客户端可正常获取" },
+    { "serviceId": "fs-oss-v2rayn", "status": "Available", "checkedAt": "2026-12-02", "note": "开源客户端可正常获取" },
+    { "serviceId": "fs-oss-v2rayng", "status": "Available", "checkedAt": "2026-12-02", "note": "开源客户端可正常获取" },
+    { "serviceId": "fs-oss-flclash", "status": "Available", "checkedAt": "2026-12-02", "note": "开源客户端可正常获取" },
+    { "serviceId": "fs-oss-hiddify", "status": "Available", "checkedAt": "2026-12-02", "note": "开源客户端可正常获取" },
+    { "serviceId": "fs-net-official-free-tier-pending", "status": "Unverified", "checkedAt": "2026-12-02", "note": "待核实官网一手额度与隐私条款" },
+    { "serviceId": "fs-net-monthly-quota-pending", "status": "Not Tested", "checkedAt": "2026-12-02", "note": "暂未实测" },
+    { "serviceId": "fs-net-new-user-quota-pending", "status": "Unverified", "checkedAt": "2026-12-02", "note": "待核实注册与额度规则" },
+    { "serviceId": "fs-net-trial-pending", "status": "Trial", "checkedAt": "2026-12-02", "note": "试用规则模型，具体品牌待核实" },
+    { "serviceId": "fs-net-ad-supported-pending", "status": "Limited", "checkedAt": "2026-12-02", "note": "存在广告与隐私限制，具体应用待核实" }
+  ]
+}

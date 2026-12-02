@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "facts": [
+    {
+      "id": "fact-oss-not-free-service",
+      "statement": "Clash Verge Rev、v2rayN、v2rayNG、FlClash、Hiddify 等开源客户端软件本身免费，但不包含免费网络节点或流量。",
+      "source": "第三方代理客户端.txt",
+      "verifiedAt": "2026-12-02",
+      "status": "verified"
+    },
+    {
+      "id": "fact-nekobox-warning",
+      "statement": "NekoBox for Android 官方项目提示维护资源有限，并警告不要使用其名称下已被第三方控制的 Google Play 版本。",
+      "source": "第三方代理客户端.txt",
+      "verifiedAt": "2026-12-02",
+      "status": "verified"
+    },
+    {
+      "id": "fact-gsy-is-paid",
+      "statement": "光速云是付费网络加速品牌（资料记载2020年开始运营），不是免费梯子；轻量版 ¥99/年为实际年付价格（69GB/月），147元套餐为一次性 247GB 总量。",
+      "source": "主推光速云品牌信息.txt / 推广机场品牌清单.txt",
+      "verifiedAt": "2026-12-02",
+      "status": "verified"
+    }
+  ]
+}

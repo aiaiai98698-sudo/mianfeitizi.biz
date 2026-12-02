@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>免费梯子 FREE TIZI</title>
+    <link>https://mianfeitizi.biz/</link>
+    <description>免费梯子资源指南与网络服务消费决策平台——免费开始，理性选择。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 02 Dec 2026 21:28:00 +0800</lastBuildDate>
+    <atom:link href="https://mianfeitizi.biz/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>免费服务数据库与 8 项决策工具上线</title>
+      <link>https://mianfeitizi.biz/services/</link>
+      <guid>https://mianfeitizi.biz/services/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 +0800</pubDate>
+      <description>建立免费服务数据库、试用到期规则、隐私评级体系与八项交互工具。</description>
+    </item>
+    <item>
+      <title>光速云是不是免费梯子？完整套餐与低价替代分析</title>
+      <link>https://mianfeitizi.biz/brands/guangsuyun/</link>
+      <guid>https://mianfeitizi.biz/brands/guangsuyun/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:24:00 +0800</pubDate>
+      <description>明确区分免费梯子与光速云付费服务，完整核对 7 档套餐价格与流量周期。</description>
+    </item>
+  </channel>
+</rss>

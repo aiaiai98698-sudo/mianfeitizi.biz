@@ -1,0 +1,286 @@
+:root {
+  /* Site DNA - Free Access Editorial + Smart Utility Dashboard */
+  --ft-bg: #FAF9F4;
+  --ft-surface: #FFFFFF;
+  --ft-surface-muted: #F3F4EC;
+  --ft-primary: #263D37;
+  --ft-primary-hover: #1D302B;
+  --ft-accent: #B8D95C;
+  --ft-accent-ink: #1C2E24;
+  --ft-secondary: #4C9A8A;
+  --ft-ink: #26332C;
+  --ft-ink-muted: #52635A;
+  --ft-border: #E5E9DF;
+  --ft-warning: #D59A42;
+  --ft-warning-bg: #FDF6E9;
+  --ft-danger: #B84A39;
+  --ft-danger-bg: #FCEEEB;
+
+  /* VitePress Theme Overrides */
+  --vp-c-bg: var(--ft-bg);
+  --vp-c-bg-alt: var(--ft-surface-muted);
+  --vp-c-bg-elv: var(--ft-surface);
+  --vp-c-bg-soft: var(--ft-surface-muted);
+  --vp-c-text-1: var(--ft-ink);
+  --vp-c-text-2: var(--ft-ink-muted);
+  --vp-c-text-3: #718178;
+  --vp-c-border: var(--ft-border);
+  --vp-c-divider: var(--ft-border);
+  --vp-c-gutter: var(--ft-border);
+
+  --vp-c-brand-1: var(--ft-primary);
+  --vp-c-brand-2: var(--ft-secondary);
+  --vp-c-brand-3: var(--ft-primary-hover);
+  --vp-c-brand-soft: rgba(76, 154, 138, 0.14);
+
+  --vp-font-family-base: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  --vp-nav-bg-color: rgba(250, 249, 244, 0.92);
+  --vp-sidebar-bg-color: var(--ft-bg);
+  --vp-code-block-bg: #1F2D29;
+}
+
+html {
+  background-color: var(--ft-bg);
+  color: var(--ft-ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ft-bg);
+  color: var(--ft-ink);
+  padding-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+.VPNavBar {
+  border-bottom: 1px solid var(--ft-border) !important;
+  backdrop-filter: blur(12px);
+}
+
+.VPNavBarTitle .title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ft-primary);
+}
+
+.VPNavBarTitle .logo {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--ft-border);
+}
+
+/* Editorial Cards & Dashboard Surfaces */
+.ft-card {
+  background: var(--ft-surface);
+  border: 1px solid var(--ft-border);
+  border-radius: 16px;
+  padding: 24px;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.25s ease,
+              box-shadow 0.28s ease;
+}
+
+.ft-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ft-secondary);
+  box-shadow: 0 12px 28px -12px rgba(38, 61, 55, 0.12);
+}
+
+.ft-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 52px 24px;
+}
+
+.ft-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.ft-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ft-secondary);
+  margin-bottom: 8px;
+}
+
+.ft-h2 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--ft-primary);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.ft-lead {
+  color: var(--ft-ink-muted);
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 8px 0 0;
+  max-width: 680px;
+}
+
+.ft-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ft-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ft-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .ft-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ft-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .ft-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ft-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Buttons */
+.ft-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.ft-btn:active {
+  transform: scale(0.97);
+}
+
+.ft-btn-primary {
+  background: var(--ft-primary);
+  color: #FAF9F4 !important;
+}
+
+.ft-btn-primary:hover {
+  background: var(--ft-primary-hover);
+}
+
+.ft-btn-accent {
+  background: var(--ft-accent);
+  color: var(--ft-accent-ink) !important;
+}
+
+.ft-btn-accent:hover {
+  background: #AAD045;
+}
+
+.ft-btn-outline {
+  background: var(--ft-surface);
+  border-color: var(--ft-border);
+  color: var(--ft-primary) !important;
+}
+
+.ft-btn-outline:hover {
+  border-color: var(--ft-primary);
+  background: var(--ft-surface-muted);
+}
+
+/* Stepped Reveal Animation */
+@keyframes ftReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ft-reveal {
+  animation: ftReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ft-reveal-delay-1 { animation-delay: 0.06s; }
+.ft-reveal-delay-2 { animation-delay: 0.12s; }
+.ft-reveal-delay-3 { animation-delay: 0.18s; }
+.ft-reveal-delay-4 { animation-delay: 0.24s; }
+
+/* Alert & Disclosure Boxes */
+.ft-disclosure {
+  background: var(--ft-warning-bg);
+  border: 1px solid rgba(213, 154, 66, 0.45);
+  border-left: 4px solid var(--ft-warning);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #5C4315;
+}
+
+.ft-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--vp-font-family-mono);
+}
+
+/* Doc Page Refinements */
+.vp-doc h1 {
+  color: var(--ft-primary);
+  letter-spacing: -0.02em;
+}
+
+.vp-doc table {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--ft-border);
+}
+
+.vp-doc th {
+  background-color: var(--ft-surface-muted);
+  color: var(--ft-primary);
+}

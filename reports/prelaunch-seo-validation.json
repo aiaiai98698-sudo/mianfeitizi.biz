@@ -1,0 +1,854 @@
+{
+  "checkedAt": "2026-12-02T15:30:17.446Z",
+  "siteUrl": "https://mianfeitizi.biz",
+  "totalHtmlFiles": 51,
+  "sitemapUrlCount": 50,
+  "robotsExists": true,
+  "htaccessExists": true,
+  "unreachableCount": 0,
+  "blockerCount": 0,
+  "blockers": [],
+  "localReleaseGate": "PASS",
+  "records": [
+    {
+      "url": "/404",
+      "bodyKind": "utility",
+      "indexPolicy": "noindex",
+      "inSitemap": false,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 0,
+      "ldTypes": [
+        "WebSite"
+      ],
+      "effectiveHan": 0,
+      "hanPassed": true
+    },
+    {
+      "url": "/about/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 129,
+      "hanPassed": true
+    },
+    {
+      "url": "/alternatives/guangsuyun",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 13998,
+      "hanPassed": true
+    },
+    {
+      "url": "/alternatives/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10002,
+      "hanPassed": true
+    },
+    {
+      "url": "/alternatives/low-cost",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 11249,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/147-onetime-plan",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10035,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/25-monthly-plan",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10084,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/99-yearly-plan",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10032,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/how-to-choose",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10003,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10667,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/is-it-free",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10027,
+      "hanPassed": true
+    },
+    {
+      "url": "/brands/guangsuyun/vs-free-tizi",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10947,
+      "hanPassed": true
+    },
+    {
+      "url": "/changelog/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 277,
+      "hanPassed": true
+    },
+    {
+      "url": "/clients/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10000,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/free-quota-vs-paid-plan",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10591,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/free-trial-vs-subscription",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 12738,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/free-vpn-vs-paid-vpn",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 16439,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/free-vs-paid",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10024,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10010,
+      "hanPassed": true
+    },
+    {
+      "url": "/compare/long-term-cost",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10769,
+      "hanPassed": true
+    },
+    {
+      "url": "/devices/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10003,
+      "hanPassed": true
+    },
+    {
+      "url": "/disclaimer/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 216,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/alternatives",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10615,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/data-limits",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10001,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/download-guide",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 13485,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 12627,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/long-term",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 12646,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/problems",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 15545,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/recommend",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10188,
+      "hanPassed": true
+    },
+    {
+      "url": "/free/speed",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 11062,
+      "hanPassed": true
+    },
+    {
+      "url": "/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite"
+      ],
+      "effectiveHan": 0,
+      "hanPassed": true
+    },
+    {
+      "url": "/methodology/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 155,
+      "hanPassed": true
+    },
+    {
+      "url": "/safety/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10000,
+      "hanPassed": true
+    },
+    {
+      "url": "/services/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10037,
+      "hanPassed": true
+    },
+    {
+      "url": "/sitemap/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 316,
+      "hanPassed": true
+    },
+    {
+      "url": "/sources/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 143,
+      "hanPassed": true
+    },
+    {
+      "url": "/tools/",
+      "bodyKind": "utility",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "effectiveHan": 1513,
+      "hanPassed": true
+    },
+    {
+      "url": "/trials/cancellation",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10054,
+      "hanPassed": true
+    },
+    {
+      "url": "/trials/conditions",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 11260,
+      "hanPassed": true
+    },
+    {
+      "url": "/trials/expiration",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 17357,
+      "hanPassed": true
+    },
+    {
+      "url": "/trials/free-data",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10637,
+      "hanPassed": true
+    },
+    {
+      "url": "/trials/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10028,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/android",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 13009,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/free-vs-paid",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 11371,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/",
+      "bodyKind": "pillar",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10115,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/ios",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 14470,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/limitations",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10644,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/mac",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10945,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/privacy",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 12006,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/recommend",
+      "bodyKind": "topic",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10028,
+      "hanPassed": true
+    },
+    {
+      "url": "/vpn/windows",
+      "bodyKind": "article",
+      "indexPolicy": "index,follow",
+      "inSitemap": true,
+      "canonicalOk": true,
+      "hasOgAndTwitter": true,
+      "h1Count": 1,
+      "ldTypes": [
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "effectiveHan": 10957,
+      "hanPassed": true
+    }
+  ]
+}

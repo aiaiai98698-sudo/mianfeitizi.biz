@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "ratingLegend": {
+    "A": "官方资料完整且近期已核实",
+    "B": "资料基本完整",
+    "C": "存在重要资料缺失",
+    "D": "已经失效或存在明显风险信号",
+    "U": "尚未核实"
+  },
+  "ratingDisclaimer": "资料评级仅代表公开文档完整度与近期核实状态，不代表绝对安全性。",
+  "policies": [
+    {
+      "id": "pol-oss-clients",
+      "targetName": "主流开源代理客户端（Clash Verge Rev / v2rayN / v2rayNG / FlClash / Hiddify）",
+      "rating": "B",
+      "privacyPolicyUrl": "待核实（依托 GitHub 开源代码仓库透明审计）",
+      "dataCollection": "本地运行为主，不直接托管用户代理服务器流量",
+      "loggingPolicy": "本地日志可由用户自行开关控制",
+      "permissionsRequired": "网络代理权限 / TUN 虚拟网卡权限（桌面端）或 VPNService 权限（Android）",
+      "autoRenewal": false,
+      "cancellationNote": "开源软件无订阅扣费",
+      "officialSource": "GitHub 官方开源仓库",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "pol-pending-free-vpn",
+      "targetName": "外部免费VPN / 免费服务（待核实队列）",
+      "rating": "U",
+      "privacyPolicyUrl": "待核实",
+      "dataCollection": "待核实",
+      "loggingPolicy": "待核实",
+      "permissionsRequired": "待核实",
+      "autoRenewal": null,
+      "cancellationNote": "待核实",
+      "officialSource": "待核实官网一手隐私政策页面",
+      "verifiedAt": null
+    }
+  ]
+}

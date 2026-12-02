@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "evidences": [
+    {
+      "id": "ev-client-doc",
+      "title": "第三方代理客户端资料核实",
+      "sourceFile": "第三方代理客户端.txt",
+      "verifiedAt": "2026-12-02",
+      "status": "verified"
+    },
+    {
+      "id": "ev-brand-list",
+      "title": "推广机场品牌清单（33家品牌及光速云7档套餐）",
+      "sourceFile": "推广机场品牌清单.txt",
+      "verifiedAt": "2026-12-02",
+      "status": "verified"
+    },
+    {
+      "id": "ev-speedtest-raw",
+      "title": "原始测速截图与区域解锁日志",
+      "sourceFile": "待导入工作区（参见 audit/EVIDENCE_AUDIT.md）",
+      "verifiedAt": null,
+      "status": "pending"
+    }
+  ]
+}

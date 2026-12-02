@@ -1,0 +1,36 @@
+{
+  "site": "https://mianfeitizi.biz",
+  "updatedAt": "2026-12-02",
+  "clusters": [
+    {
+      "clusterId": "cluster-free-tizi",
+      "pillarUrl": "/free/",
+      "spokes": ["/free/recommend", "/free/download-guide", "/free/long-term", "/free/data-limits", "/free/speed", "/free/problems", "/free/alternatives"]
+    },
+    {
+      "clusterId": "cluster-free-services-db",
+      "pillarUrl": "/services/",
+      "spokes": ["/tools/"]
+    },
+    {
+      "clusterId": "cluster-free-trials",
+      "pillarUrl": "/trials/",
+      "spokes": ["/trials/free-data", "/trials/expiration", "/trials/cancellation", "/trials/conditions"]
+    },
+    {
+      "clusterId": "cluster-free-vpn",
+      "pillarUrl": "/vpn/",
+      "spokes": ["/vpn/recommend", "/vpn/android", "/vpn/ios", "/vpn/windows", "/vpn/mac", "/vpn/privacy", "/vpn/limitations", "/vpn/free-vs-paid"]
+    },
+    {
+      "clusterId": "cluster-compare",
+      "pillarUrl": "/compare/",
+      "spokes": ["/compare/free-vs-paid", "/compare/free-vpn-vs-paid-vpn", "/compare/free-trial-vs-subscription", "/compare/free-quota-vs-paid-plan", "/compare/long-term-cost"]
+    },
+    {
+      "clusterId": "cluster-alternatives-gsy",
+      "pillarUrl": "/alternatives/",
+      "spokes": ["/alternatives/guangsuyun", "/alternatives/low-cost", "/brands/guangsuyun/", "/brands/guangsuyun/is-it-free", "/brands/guangsuyun/vs-free-tizi", "/brands/guangsuyun/99-yearly-plan", "/brands/guangsuyun/25-monthly-plan", "/brands/guangsuyun/147-onetime-plan", "/brands/guangsuyun/how-to-choose"]
+    }
+  ]
+}

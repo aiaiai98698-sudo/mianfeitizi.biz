@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "entities": [
+    { "id": "ent-free-tizi", "name": "免费梯子", "type": "TopicConcept", "canonicalUrl": "https://mianfeitizi.biz/free/" },
+    { "id": "ent-free-vpn", "name": "免费VPN", "type": "ServiceCategory", "canonicalUrl": "https://mianfeitizi.biz/vpn/" },
+    { "id": "ent-free-service", "name": "免费服务", "type": "Dataset", "canonicalUrl": "https://mianfeitizi.biz/services/" },
+    { "id": "ent-free-trial", "name": "免费试用", "type": "OfferModel", "canonicalUrl": "https://mianfeitizi.biz/trials/" },
+    { "id": "ent-free-quota", "name": "免费额度", "type": "Constraint", "canonicalUrl": "https://mianfeitizi.biz/free/data-limits" },
+    { "id": "ent-client", "name": "客户端", "type": "SoftwareApplication", "canonicalUrl": "https://mianfeitizi.biz/clients/" },
+    { "id": "ent-privacy-policy", "name": "隐私政策", "type": "CompliancePolicy", "canonicalUrl": "https://mianfeitizi.biz/safety/" },
+    { "id": "ent-paid-alt", "name": "付费替代", "type": "DecisionCategory", "canonicalUrl": "https://mianfeitizi.biz/alternatives/" },
+    { "id": "ent-guangsuyun", "name": "光速云", "type": "PaidNetworkService", "canonicalUrl": "https://mianfeitizi.biz/brands/guangsuyun/" }
+  ]
+}
